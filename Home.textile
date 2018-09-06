@@ -1,0 +1,5 @@
+Welcome to the REST_API_IRepository wiki!
+
+Please see original post
+
+"Repository Pattern – for the REST API":http://bryanavery.co.uk/repository-pattern-for-the-rest-api/
